@@ -51,11 +51,11 @@ importers:
         specifier: ^1.94.0
         version: 1.94.0(@types/react@19.3.0)(react@19.3.0)
       mcp-handler:
-        specifier: ^2.5.0
-        version: 2.5.0(@modelcontextprotocol/server@2.4.0)(@opentelemetry/api@1.9.0)(next@16.5.3(@babel/core@7.29.21)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))
+        specifier: ^2.6.0
+        version: 2.6.0(@modelcontextprotocol/server@2.4.0)(@opentelemetry/api@1.9.0)(next@16.5.3(@babel/core@7.29.17)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))
       next:
         specifier: 16.5.3
-        version: 16.5.3(@babel/core@7.29.21)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+        version: 16.5.3(@babel/core@7.29.17)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       next-themes:
         specifier: ^0.4.6
         version: 0.4.6(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
@@ -4070,8 +4070,8 @@ packages:
     resolution: {integrity: sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g==}
     engines: {node: '>= 0.4'}
 
-  mcp-handler@2.5.0:
-    resolution: {integrity: sha512-en+q+3njevtO1ZKZI7+ihkZ6VZFQrJbyk5+1SKdA0HTqEKWsQuZ/W4M2dJWeny5Bc015fVlTiArhRRV4H7g1ZA==}
+  mcp-handler@2.6.0:
+    resolution: {integrity: sha512-grwaxj2a0UjTEhXgNxOepNiIc4DebrGFTK/Db3Jz+i6Y2o+YW8TvjjoZW/VWgS1vc+0qAau5tx4R+6Hb6Edp9w==}
     engines: {node: '>=20'}
     hasBin: true
     peerDependencies:
@@ -9323,14 +9323,14 @@ snapshots:
 
   math-intrinsics@1.1.0: {}
 
-  mcp-handler@2.5.0(@modelcontextprotocol/server@2.4.0)(@opentelemetry/api@1.9.0)(next@16.5.3(@babel/core@7.29.21)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)):
+  mcp-handler@2.6.0(@modelcontextprotocol/server@2.4.0)(@opentelemetry/api@1.9.0)(next@16.5.3(@babel/core@7.29.17)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)):
     dependencies:
       '@modelcontextprotocol/server': 2.4.0
       chalk: 5.6.2
       commander: 11.1.0
     optionalDependencies:
       '@opentelemetry/api': 1.9.0
-      next: 16.5.3(@babel/core@7.29.21)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      next: 16.5.3(@babel/core@7.29.17)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
 
   mdast-util-from-markdown@2.0.3:
     dependencies:
@@ -9649,7 +9649,7 @@ snapshots:
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
 
-  next@16.5.3(@babel/core@7.29.21)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0):
+  next@16.5.3(@babel/core@7.29.17)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0):
     dependencies:
       '@next/env': 16.5.3
       '@next/safe-image-optimization': 0.0.5
@@ -9659,7 +9659,7 @@ snapshots:
       postcss: 8.5.23
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
-      styled-jsx: 5.1.6(@babel/core@7.29.21)(react@19.3.0)
+      styled-jsx: 5.1.6(@babel/core@7.29.17)(react@19.3.0)
     optionalDependencies:
       '@next/swc-darwin-arm64': 16.5.3
       '@next/swc-darwin-x64': 16.5.3
@@ -10558,12 +10558,12 @@ snapshots:
     dependencies:
       inline-style-parser: 0.2.7
 
-  styled-jsx@5.1.6(@babel/core@7.29.21)(react@19.3.0):
+  styled-jsx@5.1.6(@babel/core@7.29.17)(react@19.3.0):
     dependencies:
       client-only: 0.0.1
       react: 19.3.0
     optionalDependencies:
-      '@babel/core': 7.29.21
+      '@babel/core': 7.29.17
 
   sucrase@3.35.1:
     dependencies:
