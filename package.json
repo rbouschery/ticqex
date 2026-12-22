@@ -95,10 +95,10 @@
     "@types/react-dom": "^19.3.0",
     "dotenv": "^18.0.10",
     "eslint": "^9",
-    "eslint-config-next": "16.5.1",
-    "supabase": "^3.6.0",
+    "eslint-config-next": "16.5.3",
+    "supabase": "^3.7.0",
     "tailwindcss": "^4.3.5",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^5",
     "vitest": "^5.1.2",
     "yaml": "^2.9.1"
