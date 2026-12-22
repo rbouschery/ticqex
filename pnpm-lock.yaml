@@ -52,10 +52,10 @@ importers:
         version: 1.91.0(@types/react@19.3.0)(react@19.3.0)
       mcp-handler:
         specifier: ^2.5.0
-        version: 2.5.0(@modelcontextprotocol/server@2.4.0)(@opentelemetry/api@1.9.0)(next@16.5.3(@babel/core@7.29.17)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))
+        version: 2.5.0(@modelcontextprotocol/server@2.4.0)(@opentelemetry/api@1.9.0)(next@16.5.3(@babel/core@7.29.21)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))
       next:
         specifier: 16.5.3
-        version: 16.5.3(@babel/core@7.29.17)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+        version: 16.5.3(@babel/core@7.29.21)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       next-themes:
         specifier: ^0.4.6
         version: 0.4.6(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
@@ -72,8 +72,8 @@ importers:
         specifier: ^10.1.0
         version: 10.1.0(@types/react@19.3.0)(react@19.3.0)
       resend:
-        specifier: ^6.44.0
-        version: 6.45.0
+        specifier: ^6.50.0
+        version: 6.50.1
       shadcn:
         specifier: ^4.24.1
         version: 4.24.1
@@ -4653,8 +4653,8 @@ packages:
     resolution: {integrity: sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==}
     engines: {node: '>=0.10.0'}
 
-  resend@6.45.0:
-    resolution: {integrity: sha512-OI7clrKrD868/X3AySH/VTN03H01u+5WzXpKsZ0doTsSMxGfvturMqUMS/JQvaUleIten5yupwLdnw2U7HMbGw==}
+  resend@6.50.1:
+    resolution: {integrity: sha512-y5wL+8GbC6cMWps9UmUCDunYOW9RP2WD3Zefz/s4aH4CcN4HdybhbF1+QvKOcI0VlIg/edBZpV0/ey5r8XC1XQ==}
     engines: {node: '>=20'}
     peerDependencies:
       '@react-email/render': '*'
@@ -9323,14 +9323,14 @@ snapshots:
 
   math-intrinsics@1.1.0: {}
 
-  mcp-handler@2.5.0(@modelcontextprotocol/server@2.4.0)(@opentelemetry/api@1.9.0)(next@16.5.3(@babel/core@7.29.17)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)):
+  mcp-handler@2.5.0(@modelcontextprotocol/server@2.4.0)(@opentelemetry/api@1.9.0)(next@16.5.3(@babel/core@7.29.21)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)):
     dependencies:
       '@modelcontextprotocol/server': 2.4.0
       chalk: 5.6.2
       commander: 11.1.0
     optionalDependencies:
       '@opentelemetry/api': 1.9.0
-      next: 16.5.3(@babel/core@7.29.17)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      next: 16.5.3(@babel/core@7.29.21)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
 
   mdast-util-from-markdown@2.0.3:
     dependencies:
@@ -9649,7 +9649,7 @@ snapshots:
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
 
-  next@16.5.3(@babel/core@7.29.17)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0):
+  next@16.5.3(@babel/core@7.29.21)(@opentelemetry/api@1.9.0)(@types/node@26.6.12)(react-dom@19.3.0(react@19.3.0))(react@19.3.0):
     dependencies:
       '@next/env': 16.5.3
       '@next/safe-image-optimization': 0.0.5
@@ -9659,7 +9659,7 @@ snapshots:
       postcss: 8.5.23
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
-      styled-jsx: 5.1.6(@babel/core@7.29.17)(react@19.3.0)
+      styled-jsx: 5.1.6(@babel/core@7.29.21)(react@19.3.0)
     optionalDependencies:
       '@next/swc-darwin-arm64': 16.5.3
       '@next/swc-darwin-x64': 16.5.3
@@ -10126,7 +10126,7 @@ snapshots:
 
   require-from-string@2.0.2: {}
 
-  resend@6.45.0:
+  resend@6.50.1:
     dependencies:
       postal-mime: 2.7.6
       standardwebhooks: 1.1.1
@@ -10558,12 +10558,12 @@ snapshots:
     dependencies:
       inline-style-parser: 0.2.7
 
-  styled-jsx@5.1.6(@babel/core@7.29.17)(react@19.3.0):
+  styled-jsx@5.1.6(@babel/core@7.29.21)(react@19.3.0):
     dependencies:
       client-only: 0.0.1
       react: 19.3.0
     optionalDependencies:
-      '@babel/core': 7.29.17
+      '@babel/core': 7.29.21
 
   sucrase@3.35.1:
     dependencies:
